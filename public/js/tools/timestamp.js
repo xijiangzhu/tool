@@ -78,8 +78,8 @@ export default {
               <option value="s">秒 (s)</option>
               <option value="ms">毫秒 (ms)</option>
             </select>
-            <button class="btn btn-primary" id="tsNow">填入当前</button>
-            <button class="btn" id="tsConv">转换</button>
+            <button class="btn" id="tsNow">填入当前</button>
+            <button class="btn btn-primary" id="tsConv">转换</button>
           </div>
           <div id="tsOut" class="mt12"><div class="empty">转换结果将显示在这里</div></div>
         </div>
@@ -93,8 +93,8 @@ export default {
         <div class="card-body">
           <div class="field-row">
             <input type="datetime-local" id="dtIn" step="1" />
-            <button class="btn btn-primary" id="dtConv">转换</button>
             <button class="btn" id="dtNow">现在</button>
+            <button class="btn btn-primary" id="dtConv">转换</button>
           </div>
           <div class="grid grid-2 mt12">
             <div class="stat"><div class="stat-label">秒级时间戳</div><div class="stat-value mono" id="dtOutS">-</div></div>
