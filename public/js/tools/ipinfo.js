@@ -150,9 +150,11 @@ export default {
           <div class="card-note">支持 IPv4 / IPv6 / 域名；本机出口见下方「我的 IP 信息」</div>
         </div>
         <div class="card-body">
-          <div class="ipq-search">
-            <svg class="ipq-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-3.9-3.9"/></svg>
-            <input type="text" id="q" class="mono" placeholder="输入 IP 或域名，如 223.5.5.5" />
+          <div class="ipq-search-row">
+            <div class="ipq-search">
+              <svg class="ipq-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5l-3.9-3.9"/></svg>
+              <input type="text" id="q" class="mono" placeholder="输入 IP 或域名，如 223.5.5.5" />
+            </div>
             <button class="btn btn-primary" id="go">查询</button>
           </div>
           <div class="chips mt10" id="quick">
@@ -185,7 +187,7 @@ export default {
     root.appendChild(wrap);
 
     const qEl = remember(wrap.querySelector('#q'), 'ipinfo.ip');
-    const qErr = formError(wrap.querySelector('.ipq-search'), wrap.querySelector('.ipq-search'));
+    const qErr = formError(wrap.querySelector('.ipq-search-row'), wrap.querySelector('.ipq-search'));
     const goBtn = wrap.querySelector('#go');
     const outEl = wrap.querySelector('#out');
     const pubOutEl = wrap.querySelector('#pubOut');

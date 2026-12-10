@@ -44,6 +44,7 @@ export default {
                 <span>毫秒</span>
               </div>
             </div>
+            <button class="btn btn-primary align-input" id="run">开始扫描</button>
           </div>
 
           <div class="field mt12">
@@ -53,10 +54,6 @@ export default {
               ${PRESETS.map(([n, v]) => `<span class="chip" data-v="${v}">${n}</span>`).join('')}
             </div>
             <div class="hint" id="portHint"></div>
-          </div>
-
-          <div class="btn-row">
-            <button class="btn btn-primary" id="run">开始扫描</button>
           </div>
         </div>
       </section>

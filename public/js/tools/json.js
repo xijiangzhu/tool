@@ -57,10 +57,10 @@ export default {
         </div>
         <div class="card-body">
           <div class="tool-bar">
-            <button class="btn btn-primary" id="fmt">格式化</button>
-            <button class="btn" id="min">压缩</button>
-            <button class="btn" id="check">校验</button>
-            <select id="indent" class="w150">
+            <button class="btn btn-sm btn-primary" id="fmt">格式化</button>
+            <button class="btn btn-sm" id="min">压缩</button>
+            <button class="btn btn-sm" id="check">校验</button>
+            <select id="indent" class="sel-sm">
               <option value="2">缩进 2 空格</option>
               <option value="4">缩进 4 空格</option>
               <option value="tab">缩进 Tab</option>

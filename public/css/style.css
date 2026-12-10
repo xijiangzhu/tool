@@ -463,6 +463,8 @@ input[type="checkbox"] { accent-color: var(--accent); width: 15px; height: 15px;
 .btn-sm { height: 30px; padding: 0 10px; font-size: 12.5px; min-width: 72px; }
 /* 纯图标按钮保持紧凑，不撑到最小宽度 */
 #themeToggle, .btn-sm.kv-del { min-width: 0; }
+/* 工具栏紧凑下拉框：与 .btn-sm 同为 30px 高、12.5px 字号 */
+.sel-sm { width: 132px; height: 30px; padding: 0 8px; font-size: 12.5px; }
 .btn:disabled { opacity: .5; cursor: not-allowed; }
 .btn.is-busy svg { animation: spin .9s linear infinite; }
 .btn-row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
@@ -675,7 +677,8 @@ table.tbl.zebra tr:nth-child(even) td { background: var(--panel-2); }
 .badge.mute { background: var(--panel-2); color: var(--muted); border-color: var(--border-strong); }
 
 .cron-hero-parse { display: flex; gap: 8px; align-items: center; }
-.cron-hero-parse input { width: 268px; }
+/* 与右侧紧凑「解析」按钮同为 30px，避免卡片头部两个控件一高一矮 */
+.cron-hero-parse input { width: 268px; height: 30px; padding: 0 10px; font-size: 12.5px; }
 
 /* 五段式大号表达式 */
 .cx-hero {
@@ -1357,14 +1360,16 @@ pre[class*="language-"], code[class*="language-"] { background: none; }
 
 /* -------------------------------- IP 查询 -------------------------------- */
 
-/* 查询窗口：图标 + 无边框输入框 + 按钮，整体作为一个描边容器；总高度与其他表单行一致 */
+/* 查询窗口：图标 + 无边框输入框，独立描边容器；按钮在 .ipq-search-row 内与之并列 */
+/* 查询按钮独立于输入框之外，放在同一行的最右侧 */
+.ipq-search-row { display: flex; align-items: center; gap: 8px; }
+.ipq-search-row .ipq-search { flex: 1 1 auto; min-width: 0; }
 .ipq-search {
   display: flex;
   align-items: center;
   gap: 8px;
-  /* 内嵌查询按钮与其他标准按钮同为 38px，容器上下各留 4px */
-  height: calc(var(--ctl-h) + 8px);
-  padding: 0 4px 0 12px;
+  height: var(--ctl-h);
+  padding: 0 12px;
   border: 1px solid var(--border-strong);
   border-radius: var(--radius-sm);
   background: var(--panel);
@@ -1382,7 +1387,6 @@ pre[class*="language-"], code[class*="language-"] { background: none; }
   background: transparent;
 }
 .ipq-search input:focus { border: 0; box-shadow: none; }
-.ipq-search .btn { flex: 0 0 auto; height: var(--ctl-h); }
 .ipq-head {
   display: flex;
   align-items: center;
@@ -1430,6 +1434,8 @@ pre[class*="language-"], code[class*="language-"] { background: none; }
 /* ------------------------- 通用尺寸 / 文本工具类 ------------------------- */
 /* 以下类是各工具里此前逐处写的 inline style，统一到一份样式，便于一处调整 */
 .field-row > .btn { flex: 0 0 auto; }
+/* 带 label 的表单行：按钮与输入框底边齐平，避免默认垂直居中导致偏高 */
+.field-row > .btn.align-input { align-self: flex-end; }
 /* 表单行里放了带标签的 field 时，不再叠加底部间距 */
 .field-row > .field { margin-bottom: 0; }
 .w150 { width: 150px; flex: 0 0 auto; }
@@ -1649,9 +1655,8 @@ pre[class*="language-"], code[class*="language-"] { background: none; }
   .kv-row { flex-wrap: wrap; }
   .kv-row input { flex: 1 1 100%; min-width: 0; }
   .kv-del { flex: 0 0 auto; }
-  .ipq-search { height: calc(var(--ctl-h) + 8px); padding: 0 6px 0 11px; }
+  .ipq-search { padding: 0 6px 0 11px; }
   .ipq-search input { flex: 1 1 auto; height: 100%; }
-  .ipq-search .btn { flex: 0 0 auto; padding: 0 14px; }
   .cron-hero-parse { flex-wrap: wrap; }
   .cron-hero-parse input { width: 100%; }
   .cron-next-now { margin-left: 0; }
