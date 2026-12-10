@@ -300,8 +300,8 @@ export default {
         body.innerHTML = `
           <div class="cron-grid">${cells.join('')}</div>
           <div class="btn-row mt12">
-            <button class="btn btn-sm btn-ghost" data-role="all">全选</button>
-            <button class="btn btn-sm btn-ghost" data-role="none">清空</button>
+            <button class="btn btn-sm" data-role="all">全选</button>
+            <button class="btn btn-sm" data-role="none">清空</button>
             <span class="note">已选 ${s.spec.length} 项，未选时按 * 处理</span>
           </div>`;
       } else {

@@ -67,7 +67,7 @@ export default {
             </select>
             <span class="spacer"></span>
             <button class="btn btn-sm" id="sample">示例</button>
-            <button class="btn btn-sm btn-ghost" id="clear">清空</button>
+            <button class="btn btn-sm" id="clear">清空</button>
           </div>
 
           <div class="split">

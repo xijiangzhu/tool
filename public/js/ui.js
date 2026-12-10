@@ -398,9 +398,9 @@ export function codeBox(opts = {}) {
         <span class="out-title"${opts.title ? '' : ' style="display:none"'}>${esc(opts.title || '')}</span>
         <span class="out-meta"></span>
         <span class="out-actions">
-          ${lang && window.Prism && window.Prism.languages[lang] ? '<button class="btn btn-sm btn-ghost" data-act="hl" title="语法高亮开关">高亮</button>' : ''}
-          <button class="btn btn-sm btn-ghost" data-act="copy">复制</button>
-          ${opts.download ? '<button class="btn btn-sm btn-ghost" data-act="dl">下载</button>' : ''}
+          ${lang && window.Prism && window.Prism.languages[lang] ? '<button class="btn btn-sm" data-act="hl" title="语法高亮开关">高亮</button>' : ''}
+          <button class="btn btn-sm" data-act="copy">复制</button>
+          ${opts.download ? '<button class="btn btn-sm" data-act="dl">下载</button>' : ''}
         </span>
       </div>
       <div class="out-body">

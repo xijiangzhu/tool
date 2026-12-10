@@ -169,7 +169,7 @@ export default {
           <div class="card-title"><span class="dot"></span>我的 IP 信息</div>
           <div class="row">
             <span class="card-note">你的公网出口 IP</span>
-            <button class="btn btn-sm btn-ghost" id="reload" title="重新检测公网出口">
+            <button class="btn btn-sm" id="reload" title="重新检测公网出口">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 12a8.5 8.5 0 1 1-2.6-6.1"/><path d="M20.5 4v5.4h-5.4"/></svg>
               刷新
             </button>
@@ -207,7 +207,7 @@ export default {
     function copyRow(el, d, rows) {
       const row = h(`<div class="btn-row mt12">
           <button class="btn btn-sm" data-act="ip">复制 IP</button>
-          <button class="btn btn-sm btn-ghost" data-act="all">复制详情</button>
+          <button class="btn btn-sm" data-act="all">复制详情</button>
         </div>`);
       el.appendChild(row);
       row.querySelector('[data-act="ip"]').addEventListener('click', () => copy(d.ip || ''));

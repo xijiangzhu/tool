@@ -26,7 +26,7 @@ export default {
             <span class="muted" id="autoHint">粘贴内容即可，无需选择编码或解码</span>
             <span class="spacer"></span>
             <button class="btn btn-sm" id="swap" title="把结果搬回输入框，自动反向转换">交换</button>
-            <button class="btn btn-sm btn-ghost" id="clear">清空</button>
+            <button class="btn btn-sm" id="clear">清空</button>
           </div>
           <div class="chips mt8 mb12" id="encExamples">
             ${EXAMPLES.map((e) => `<span class="chip" data-v="${esc(e.v)}">${e.label}</span>`).join('')}

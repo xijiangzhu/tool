@@ -443,8 +443,8 @@ input[type="checkbox"] { accent-color: var(--accent); width: 15px; height: 15px;
 }
 /* hover 统一加深，不再切到更浅的 accent-2（深色主题下白字会看不清） */
 .btn-primary:hover { background: var(--accent); border-color: var(--accent); color: #fff; filter: brightness(.92); }
-.btn-ghost { background: transparent; border-color: transparent; color: var(--muted); }
-.btn-ghost:hover { background: var(--panel-2); border-color: var(--border); }
+/* 按钮体系统一为两色：主操作用 .btn-primary（蓝），其余按钮一律白底。
+   原 btn-ghost（透明轻量）已停用，类名从各模板移除，样式自动回落到 .btn */
 .btn-sm { height: 30px; padding: 0 10px; font-size: 12.5px; }
 .btn:disabled { opacity: .5; cursor: not-allowed; }
 .btn.is-busy svg { animation: spin .9s linear infinite; }
@@ -525,7 +525,7 @@ input[type="checkbox"] { accent-color: var(--accent); width: 15px; height: 15px;
   border-color: var(--accent-2);
   color: var(--accent-2);
 }
-.out-actions .btn-ghost.active:hover { background: var(--accent-soft); border-color: var(--accent-2); color: var(--accent-2); }
+.out-actions .btn.active:hover { background: var(--accent-soft); border-color: var(--accent-2); color: var(--accent-2); }
 .out-body {
   position: relative;
   overflow: auto;

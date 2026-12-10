@@ -47,7 +47,7 @@ export default {
               <span class="pane-title">请求头</span>
               <span class="pane-note">逐行填写，留空的名称会被忽略</span>
               <span class="spacer"></span>
-              <button class="btn btn-sm btn-ghost" id="addH">+ 添加</button>
+              <button class="btn btn-sm" id="addH">+ 添加</button>
             </div>
             <div class="pane-body" id="headers"></div>
           </div>
@@ -68,7 +68,7 @@ export default {
             <label class="check"><input type="checkbox" id="follow" checked /> 跟随重定向</label>
             <span class="spacer"></span>
             <button class="btn" id="curl">复制 cURL</button>
-            <button class="btn btn-ghost" id="clear">清空</button>
+            <button class="btn" id="clear">清空</button>
           </div>
         </div>
       </section>
@@ -86,7 +86,7 @@ export default {
         <div class="kv-row">
           <input type="text" class="hk mono" placeholder="Header 名，如 Content-Type" value="${esc(k)}" />
           <input type="text" class="hv mono" placeholder="值，如 application/json" value="${esc(v)}" />
-          <button class="btn btn-sm btn-ghost kv-del" title="删除">✕</button>
+          <button class="btn btn-sm kv-del" title="删除">✕</button>
         </div>
       `);
       row.querySelector('.kv-del').addEventListener('click', () => row.remove());

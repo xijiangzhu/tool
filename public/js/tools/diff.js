@@ -348,7 +348,7 @@ export default {
             <span class="spacer"></span>
             <button type="button" class="btn btn-sm" id="swap">交换左右</button>
             <button type="button" class="btn btn-sm" id="sample">示例</button>
-            <button type="button" class="btn btn-sm btn-ghost" id="clear">清空</button>
+            <button type="button" class="btn btn-sm" id="clear">清空</button>
           </div>
 
           <div class="diff-scroll" id="scroll">
@@ -358,8 +358,8 @@ export default {
                   <span class="diff-pane-title">原文件<span class="pane-tag">A</span></span>
                   <span class="diff-pane-meta" id="metaA">0 行</span>
                   <span class="out-actions">
-                    <button type="button" class="btn btn-sm btn-ghost" data-load="a">载入文件</button>
-                    <button type="button" class="btn btn-sm btn-ghost" data-clear="a">清空</button>
+                    <button type="button" class="btn btn-sm" data-load="a">载入文件</button>
+                    <button type="button" class="btn btn-sm" data-clear="a">清空</button>
                   </span>
                 </div>
                 <div class="diff-code">
@@ -377,8 +377,8 @@ export default {
                   <span class="diff-pane-title">新文件<span class="pane-tag">B</span></span>
                   <span class="diff-pane-meta" id="metaB">0 行</span>
                   <span class="out-actions">
-                    <button type="button" class="btn btn-sm btn-ghost" data-load="b">载入文件</button>
-                    <button type="button" class="btn btn-sm btn-ghost" data-clear="b">清空</button>
+                    <button type="button" class="btn btn-sm" data-load="b">载入文件</button>
+                    <button type="button" class="btn btn-sm" data-clear="b">清空</button>
                   </span>
                 </div>
                 <div class="diff-code">

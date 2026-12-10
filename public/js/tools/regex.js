@@ -138,7 +138,7 @@ export default {
         <div class="modal-box cheat" role="dialog" aria-modal="true" aria-label="常用正则语法">
           <div class="modal-head">
             <div class="card-title"><span class="dot"></span>常用语法<span class="card-note" style="font-weight:400">点击插入不关窗，插错可撤销</span></div>
-            <button class="btn btn-sm btn-ghost" id="cheatClose">关闭</button>
+            <button class="btn btn-sm" id="cheatClose">关闭</button>
           </div>
           <div class="modal-body">
             <table class="tbl zebra">
@@ -160,8 +160,8 @@ export default {
           <div style="border-top:1px solid var(--border); padding:9px 16px; display:flex; gap:8px; align-items:center;">
             <span class="card-note">当前正则</span>
             <code class="mono" id="cheatEcho" style="flex:1; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; font-size:12.5px;">（空）</code>
-            <button class="btn btn-sm btn-ghost" id="cheatUndo" title="删掉上一次插入的语法">撤销</button>
-            <button class="btn btn-sm btn-ghost" id="cheatClear" title="清空正则输入框">清空</button>
+            <button class="btn btn-sm" id="cheatUndo" title="删掉上一次插入的语法">撤销</button>
+            <button class="btn btn-sm" id="cheatClear" title="清空正则输入框">清空</button>
           </div>
         </div>
       </div>

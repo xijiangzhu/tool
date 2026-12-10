@@ -228,7 +228,7 @@ export default {
                   <label class="inline-field">目标前缀 <span class="mono">/${prefix} →</span>
                     <input type="number" id="sval" value="${Math.min(32, prefix + 2)}" min="${prefix + 1}" max="32" />
                   </label>
-                  <button class="btn btn-primary" id="split">划分</button>
+                  <button class="btn" id="split">划分</button>
                 </div>`}
             <div id="splitOut" class="mt12"></div>
           </div>
