@@ -228,9 +228,21 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 8px;
   font-size: 12px;
   color: var(--muted);
 }
+
+/* 左下角时钟：日期 时间 星期，单行不换行；等宽数字避免秒数跳动时抖动 */
+#clockNow {
+  flex: 1;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-variant-numeric: tabular-nums;
+}
+.sidebar-footer .btn { flex: 0 0 auto; }
 
 .main { flex: 1; display: flex; flex-direction: column; overflow: hidden; }
 

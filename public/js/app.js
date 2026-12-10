@@ -1,6 +1,6 @@
 /* 应用入口：工具注册、导航、路由、主题 */
 
-import { h, esc, toast, runDispose } from './ui.js';
+import { h, esc, toast, runDispose, fmtDateTime } from './ui.js';
 
 import base64 from './tools/base64.js';
 import json from './tools/json.js';
@@ -261,11 +261,12 @@ async function route() {
 window.addEventListener('hashchange', route);
 
 /* ------------------------------ 时钟 ------------------------------ */
-setInterval(() => {
-  const d = new Date();
-  const p = (n) => String(n).padStart(2, '0');
-  clockEl.textContent = `${p(d.getHours())}:${p(d.getMinutes())}:${p(d.getSeconds())}`;
-}, 1000);
+// 与站内其它时间展示统一：YYYY-MM-DD HH:mm:ss 周X
+function tickClock() {
+  clockEl.textContent = fmtDateTime(new Date(), { week: true });
+}
+tickClock();
+setInterval(tickClock, 1000);
 
 /* 全局错误提示 */
 window.addEventListener('unhandledrejection', (e) => {
