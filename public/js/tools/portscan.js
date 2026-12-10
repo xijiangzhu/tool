@@ -44,12 +44,14 @@ export default {
                 <span>毫秒</span>
               </div>
             </div>
-            <button class="btn btn-primary align-input" id="run">开始扫描</button>
           </div>
 
           <div class="field mt12">
             <label class="lb">端口范围</label>
-            <input type="text" id="ports" class="mono" placeholder="22,80,443 或 1-1024" />
+            <div class="ports-row">
+              <input type="text" id="ports" class="mono" placeholder="22,80,443 或 1-1024" />
+              <button class="btn btn-primary" id="run">开始扫描</button>
+            </div>
             <div class="chips mt8">
               ${PRESETS.map(([n, v]) => `<span class="chip" data-v="${v}">${n}</span>`).join('')}
             </div>
@@ -75,7 +77,7 @@ export default {
     remember(hostEl, 'portscan.host');
     remember(portsEl, 'portscan.ports');
     const hostErr = formError(hostEl.closest('.field-row'), hostEl);
-    const portsErr = formError(portsEl, portsEl);
+    const portsErr = formError(portsEl.closest('.ports-row'), portsEl);
     const outEl = wrap.querySelector('#out');
     const metaEl = wrap.querySelector('#meta');
     const resultCard = wrap.querySelector('#resultCard');

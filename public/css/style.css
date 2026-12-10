@@ -440,6 +440,8 @@ input[type="checkbox"] { accent-color: var(--accent); width: 15px; height: 15px;
   background: var(--panel);
   color: var(--text-2);
   font-size: 13px;
+  /* 收紧行高：避免继承 body 的 1.6 让按钮文字在视觉上略偏下 */
+  line-height: 1.2;
   font-weight: 600;
   font-family: inherit;
   cursor: pointer;
@@ -1434,8 +1436,10 @@ pre[class*="language-"], code[class*="language-"] { background: none; }
 /* ------------------------- 通用尺寸 / 文本工具类 ------------------------- */
 /* 以下类是各工具里此前逐处写的 inline style，统一到一份样式，便于一处调整 */
 .field-row > .btn { flex: 0 0 auto; }
-/* 带 label 的表单行：按钮与输入框底边齐平，避免默认垂直居中导致偏高 */
-.field-row > .btn.align-input { align-self: flex-end; }
+/* 端口范围：输入框与「开始扫描」按钮并列，按钮在输入框右侧 */
+.ports-row { display: flex; align-items: center; gap: 8px; }
+.ports-row input { flex: 1 1 auto; min-width: 0; }
+.ports-row .btn { flex: 0 0 auto; }
 /* 表单行里放了带标签的 field 时，不再叠加底部间距 */
 .field-row > .field { margin-bottom: 0; }
 .w150 { width: 150px; flex: 0 0 auto; }
@@ -1645,6 +1649,8 @@ pre[class*="language-"], code[class*="language-"] { background: none; }
   .field-row > .grow,
   .field-row > .grow2 { flex: 1 1 100%; width: auto; max-width: none; min-width: 0; }
   .field-row > .btn { flex: 1 1 100%; }
+  .ports-row { flex-wrap: wrap; }
+  .ports-row .btn { flex: 1 1 100%; }
   .input-suffix { width: 100%; }
   .input-suffix input { flex: 1 1 auto; width: auto; }
   .tool-bar { gap: 8px; }
