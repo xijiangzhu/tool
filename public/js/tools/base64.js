@@ -51,9 +51,9 @@ export default {
             </div>
             <label class="check"><input type="checkbox" id="live" checked /> 实时转换</label>
             <span class="spacer"></span>
-            <button class="btn btn-sm" id="swap">交换</button>
-            <button class="btn btn-sm" id="clear">清空</button>
-            <button class="btn btn-sm btn-primary" id="run">立即转换</button>
+            <button class="btn" id="swap">交换</button>
+            <button class="btn" id="clear">清空</button>
+            <button class="btn btn-primary" id="run">立即转换</button>
           </div>
           <div class="split">
             <div id="inBox"></div>

@@ -445,7 +445,12 @@ input[type="checkbox"] { accent-color: var(--accent); width: 15px; height: 15px;
 .btn-primary:hover { background: var(--accent); border-color: var(--accent); color: #fff; filter: brightness(.92); }
 /* 按钮体系统一为两色：主操作用 .btn-primary（蓝），其余按钮一律白底。
    原 btn-ghost（透明轻量）已停用，类名从各模板移除，样式自动回落到 .btn */
-.btn-sm { height: 30px; padding: 0 10px; font-size: 12.5px; }
+/* 尺寸分两级：标准按钮 38px 高 / 最窄 120px，紧凑按钮 30px 高 / 最窄 72px。
+   同一级内等宽，避免「发送」「查询」这类短文字按钮明显窄于其他主按钮 */
+.btn:not(.btn-sm) { min-width: 120px; }
+.btn-sm { height: 30px; padding: 0 10px; font-size: 12.5px; min-width: 72px; }
+/* 纯图标按钮保持紧凑，不撑到最小宽度 */
+#themeToggle, .btn-sm.kv-del { min-width: 0; }
 .btn:disabled { opacity: .5; cursor: not-allowed; }
 .btn.is-busy svg { animation: spin .9s linear infinite; }
 .btn-row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
@@ -1345,8 +1350,9 @@ pre[class*="language-"], code[class*="language-"] { background: none; }
   display: flex;
   align-items: center;
   gap: 8px;
-  height: var(--ctl-h);
-  padding: 0 3px 0 12px;
+  /* 内嵌查询按钮与其他标准按钮同为 38px，容器上下各留 4px */
+  height: calc(var(--ctl-h) + 8px);
+  padding: 0 4px 0 12px;
   border: 1px solid var(--border-strong);
   border-radius: var(--radius-sm);
   background: var(--panel);
@@ -1364,7 +1370,7 @@ pre[class*="language-"], code[class*="language-"] { background: none; }
   background: transparent;
 }
 .ipq-search input:focus { border: 0; box-shadow: none; }
-.ipq-search .btn { flex: 0 0 auto; height: calc(var(--ctl-h) - 8px); }
+.ipq-search .btn { flex: 0 0 auto; height: var(--ctl-h); }
 .ipq-head {
   display: flex;
   align-items: center;
@@ -1631,7 +1637,7 @@ pre[class*="language-"], code[class*="language-"] { background: none; }
   .kv-row { flex-wrap: wrap; }
   .kv-row input { flex: 1 1 100%; min-width: 0; }
   .kv-del { flex: 0 0 auto; }
-  .ipq-search { height: var(--ctl-h); padding: 0 6px 0 11px; }
+  .ipq-search { height: calc(var(--ctl-h) + 8px); padding: 0 6px 0 11px; }
   .ipq-search input { flex: 1 1 auto; height: 100%; }
   .ipq-search .btn { flex: 0 0 auto; padding: 0 14px; }
   .cron-hero-parse { flex-wrap: wrap; }

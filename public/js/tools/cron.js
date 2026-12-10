@@ -125,7 +125,7 @@ export default {
           <div class="cx-hero" id="exprView"></div>
           <div class="cron-desc" id="desc"></div>
           <div class="cron-hero-foot">
-            <button class="btn btn-primary" id="copy">复制表达式</button>
+            <button class="btn" id="copy">复制表达式</button>
             <button class="btn" id="copyCmd">复制 crontab 行</button>
             <div class="cron-next-now" id="nextNow"></div>
           </div>

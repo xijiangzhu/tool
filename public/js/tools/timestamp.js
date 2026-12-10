@@ -93,7 +93,7 @@ export default {
         <div class="card-body">
           <div class="field-row">
             <input type="datetime-local" id="dtIn" step="1" />
-            <button class="btn" id="dtNow">现在</button>
+            <button class="btn" id="dtNow">填入当前</button>
             <button class="btn btn-primary" id="dtConv">转换</button>
           </div>
           <div class="grid grid-2 mt12">

@@ -71,7 +71,7 @@ export default {
             <button class="btn btn-sm" id="clear">清空</button>
             <button class="btn btn-sm" id="copyHtml">复制 HTML</button>
             <button class="btn btn-sm" id="dlMd">下载 .md</button>
-            <button class="btn btn-sm btn-primary" id="dlHtml">下载 .html</button>
+            <button class="btn btn-sm" id="dlHtml">下载 .html</button>
           </div>
         </div>
         <div class="card-body tight">
